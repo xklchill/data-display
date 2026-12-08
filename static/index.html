@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>数据探查</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="top">
+    <div>
+      <p class="brand">数据探查</p>
+      <p class="tagline">上传数据集，先按格式归类；点进单个文件，先看「单条数据格式」——一条样本的完整结构，方便按这个格式调用，再看字段、类型和分布。</p>
+    </div>
+    <p class="badge local">本地自动解析，不调用大模型</p>
+  </header>
+  <p id="banner" class="banner" hidden></p>
+
+  <main id="home">
+    <section class="panel">
+      <h2>上传一个文件</h2>
+      <div id="drop" class="drop">
+        <p><strong>把文件拖到这里</strong>，或
+          <label class="link">点击选择
+            <input id="file" type="file" accept=".json,.jsonl,.ndjson,.csv,.tsv,.xlsx">
+          </label>
+        </p>
+        <p class="muted">一次一个。支持 JSON、JSONL / NDJSON、CSV、TSV、Excel（.xlsx）。解析只在本机内存中进行，不写磁盘。</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>试用样例</h2>
+      <p class="muted">没有自己的数据时，载入样例。它会进入下方对应的类型。</p>
+      <div id="sample-list" class="samples"></div>
+    </section>
+
+    <section class="panel">
+      <h2>按类型归类</h2>
+      <p class="muted">点击文件名进入该文件，查看单条数据格式、当前样本原文、字段表、分布和嵌表预览。</p>
+      <div id="catalog"></div>
+    </section>
+  </main>
+
+  <main id="detail" hidden></main>
+
+  <footer>
+    数据只留在本次 <code>python main.py</code> 进程的内存里。重启服务后需要重新上传。无账号，无 API Key。
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
