@@ -1,0 +1,2385 @@
+[
+  {
+    "id": "wtq_0001",
+    "question": "Which player scored the most goals in the 2000 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Messi",
+          "Barcelona",
+          "34",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "30",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0002",
+    "question": "Which player scored the most goals in the 2001 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ronaldo",
+          "Madrid",
+          "31",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "17",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "14",
+          "8"
+        ]
+      ]
+    },
+    "answer": "Ronaldo",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0003",
+    "question": "Which player scored the most goals in the 2002 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Villa",
+          "Barcelona",
+          "18",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "15",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "20",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "22",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0004",
+    "question": "Which player scored the most goals in the 2003 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Rooney",
+          "Man Utd",
+          "16",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "21",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "23",
+          "11"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "17",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "15",
+          "4"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0005",
+    "question": "Which player scored the most goals in the 2004 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Drogba",
+          "Chelsea",
+          "22",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "24",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "18",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "16",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "30",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "26",
+          "9"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0006",
+    "question": "Which player scored the most goals in the 2005 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Henry",
+          "Arsenal",
+          "25",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "19",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "17",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "31",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "27",
+          "9"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "13",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "10",
+          "6"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "15",
+          "5"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0007",
+    "question": "Which player scored the most goals in the 2006 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ibrahimovic",
+          "Milan",
+          "20",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "18",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "32",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "28",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "14",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "11",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "16",
+          "5"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "18",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "12",
+          "6"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "10",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0008",
+    "question": "Which player scored the most goals in the 2007 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Eto'o",
+          "Inter",
+          "19",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "33",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "29",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "15",
+          "6"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "12",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "17",
+          "6"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "19",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "13",
+          "7"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "11",
+          "2"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "25",
+          "14"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "21",
+          "6"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "7",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0009",
+    "question": "Which player scored the most goals in the 2008 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Messi",
+          "Barcelona",
+          "34",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "30",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "16",
+          "6"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0010",
+    "question": "Which player scored the most goals in the 2009 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ronaldo",
+          "Madrid",
+          "31",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "17",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "14",
+          "8"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "19",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "21",
+          "10"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "15",
+          "8"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "13",
+          "3"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "27",
+          "15"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "23",
+          "7"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "9",
+          "3"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "6",
+          "4"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "11",
+          "3"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "13",
+          "6"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "7",
+          "4"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "5",
+          "0"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "19",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Ronaldo",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0011",
+    "question": "Which player scored the most goals in the 2010 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Villa",
+          "Barcelona",
+          "18",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "15",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "20",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "22",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0012",
+    "question": "Which player scored the most goals in the 2011 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Rooney",
+          "Man Utd",
+          "16",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "21",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "23",
+          "11"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "17",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "15",
+          "4"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "29",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "25",
+          "8"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0013",
+    "question": "Which player scored the most goals in the 2000 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Drogba",
+          "Chelsea",
+          "22",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "24",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "18",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "16",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "30",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "26",
+          "9"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "12",
+          "4"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "9",
+          "6"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "14",
+          "4"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0014",
+    "question": "Which player scored the most goals in the 2001 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Henry",
+          "Arsenal",
+          "25",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "19",
+          "10"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0015",
+    "question": "Which player scored the most goals in the 2002 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ibrahimovic",
+          "Milan",
+          "20",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "18",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "32",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "28",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "14",
+          "5"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0016",
+    "question": "Which player scored the most goals in the 2003 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Eto'o",
+          "Inter",
+          "19",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "33",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "29",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "15",
+          "6"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "12",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "17",
+          "6"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "19",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "13",
+          "7"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "11",
+          "2"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "25",
+          "14"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "21",
+          "6"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0017",
+    "question": "Which player scored the most goals in the 2004 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Messi",
+          "Barcelona",
+          "34",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "30",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0018",
+    "question": "Which player scored the most goals in the 2005 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ronaldo",
+          "Madrid",
+          "31",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "17",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "14",
+          "8"
+        ]
+      ]
+    },
+    "answer": "Ronaldo",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0019",
+    "question": "Which player scored the most goals in the 2006 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Villa",
+          "Barcelona",
+          "18",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "15",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "20",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "22",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0020",
+    "question": "Which player scored the most goals in the 2007 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Rooney",
+          "Man Utd",
+          "16",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "21",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "23",
+          "11"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "17",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "15",
+          "4"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0021",
+    "question": "Which player scored the most goals in the 2008 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Drogba",
+          "Chelsea",
+          "22",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "24",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "18",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "16",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "30",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "26",
+          "9"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0022",
+    "question": "Which player scored the most goals in the 2009 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Henry",
+          "Arsenal",
+          "25",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "19",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "17",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "31",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "27",
+          "9"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "13",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "10",
+          "6"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "15",
+          "5"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "easy"
+    }
+  },
+  {
+    "id": "wtq_0023",
+    "question": "Which player scored the most goals in the 2010 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ibrahimovic",
+          "Milan",
+          "20",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "18",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "32",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "28",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "14",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "11",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "16",
+          "5"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "18",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "12",
+          "6"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "10",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0024",
+    "question": "Which player scored the most goals in the 2011 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Eto'o",
+          "Inter",
+          "19",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "33",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "29",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "15",
+          "6"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "12",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "17",
+          "6"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "19",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "13",
+          "7"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "11",
+          "2"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "25",
+          "14"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "21",
+          "6"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "7",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0025",
+    "question": "Which player scored the most goals in the 2000 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Messi",
+          "Barcelona",
+          "34",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "30",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "16",
+          "6"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0026",
+    "question": "Which player scored the most goals in the 2001 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ronaldo",
+          "Madrid",
+          "31",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "17",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "14",
+          "8"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "19",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "21",
+          "10"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "15",
+          "8"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "13",
+          "3"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "27",
+          "15"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "23",
+          "7"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "9",
+          "3"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "6",
+          "4"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "11",
+          "3"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "13",
+          "6"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "7",
+          "4"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "5",
+          "0"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "19",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Ronaldo",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0027",
+    "question": "Which player scored the most goals in the 2002 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Villa",
+          "Barcelona",
+          "18",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "15",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "20",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "22",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0028",
+    "question": "Which player scored the most goals in the 2003 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Rooney",
+          "Man Utd",
+          "16",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "21",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "23",
+          "11"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "17",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "15",
+          "4"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "29",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "25",
+          "8"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0029",
+    "question": "Which player scored the most goals in the 2004 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Drogba",
+          "Chelsea",
+          "22",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "24",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "18",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "16",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "30",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "26",
+          "9"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "12",
+          "4"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "9",
+          "6"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "14",
+          "4"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0030",
+    "question": "Which player scored the most goals in the 2005 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Henry",
+          "Arsenal",
+          "25",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "19",
+          "10"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0031",
+    "question": "Which player scored the most goals in the 2006 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ibrahimovic",
+          "Milan",
+          "20",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "18",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "32",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "28",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "14",
+          "5"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0032",
+    "question": "Which player scored the most goals in the 2007 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Eto'o",
+          "Inter",
+          "19",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "33",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "29",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "15",
+          "6"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "12",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "17",
+          "6"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "19",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "13",
+          "7"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "11",
+          "2"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "25",
+          "14"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "21",
+          "6"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0033",
+    "question": "Which player scored the most goals in the 2008 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Messi",
+          "Barcelona",
+          "34",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "30",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0034",
+    "question": "Which player scored the most goals in the 2009 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ronaldo",
+          "Madrid",
+          "31",
+          "11"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "17",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "14",
+          "8"
+        ]
+      ]
+    },
+    "answer": "Ronaldo",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "medium"
+    }
+  },
+  {
+    "id": "wtq_0035",
+    "question": "Which player scored the most goals in the 2010 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Villa",
+          "Barcelona",
+          "18",
+          "7"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "15",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "20",
+          "7"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "22",
+          "11"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "id": "wtq_0036",
+    "question": "Which player scored the most goals in the 2011 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Rooney",
+          "Man Utd",
+          "16",
+          "9"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "21",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "23",
+          "11"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "17",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "15",
+          "4"
+        ]
+      ]
+    },
+    "answer": "Henry",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "dev",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "id": "wtq_0037",
+    "question": "Which player scored the most goals in the 2000 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Drogba",
+          "Chelsea",
+          "22",
+          "8"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "24",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "18",
+          "9"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "16",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "30",
+          "16"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "26",
+          "9"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "id": "wtq_0038",
+    "question": "Which player scored the most goals in the 2001 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Henry",
+          "Arsenal",
+          "25",
+          "12"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "19",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "17",
+          "5"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "31",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "27",
+          "9"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "13",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "10",
+          "6"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "15",
+          "5"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "id": "wtq_0039",
+    "question": "Which player scored the most goals in the 2002 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Ibrahimovic",
+          "Milan",
+          "20",
+          "10"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "18",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "32",
+          "17"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "28",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "14",
+          "5"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "11",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "16",
+          "5"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "18",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "12",
+          "6"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "10",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train",
+      "difficulty": "hard"
+    }
+  },
+  {
+    "id": "wtq_0040",
+    "question": "Which player scored the most goals in the 2003 season?",
+    "table": {
+      "header": [
+        "Player",
+        "Club",
+        "Goals",
+        "Assists"
+      ],
+      "rows": [
+        [
+          "Eto'o",
+          "Inter",
+          "19",
+          "6"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "33",
+          "18"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "29",
+          "10"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "15",
+          "6"
+        ],
+        [
+          "Rooney",
+          "Man Utd",
+          "12",
+          "7"
+        ],
+        [
+          "Drogba",
+          "Chelsea",
+          "17",
+          "6"
+        ],
+        [
+          "Henry",
+          "Arsenal",
+          "19",
+          "9"
+        ],
+        [
+          "Ibrahimovic",
+          "Milan",
+          "13",
+          "7"
+        ],
+        [
+          "Eto'o",
+          "Inter",
+          "11",
+          "2"
+        ],
+        [
+          "Messi",
+          "Barcelona",
+          "25",
+          "14"
+        ],
+        [
+          "Ronaldo",
+          "Madrid",
+          "21",
+          "6"
+        ],
+        [
+          "Villa",
+          "Barcelona",
+          "7",
+          "2"
+        ]
+      ]
+    },
+    "answer": "Messi",
+    "meta": {
+      "source": "WikiTQ",
+      "split": "train"
+    }
+  }
+]
